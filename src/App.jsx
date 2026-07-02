@@ -29,7 +29,7 @@ const TECH_PILLS = [
 
 const EXPERIENCE = [
   {
-    role: "Backend Developer Intern",
+    role: "Backend Developer ",
     company: "Forty4 Tech Pvt Ltd — Remote, India",
     date: "Oct 2025 – Present",
     desc: "Developing and maintaining RESTful APIs using Node.js and Express.js. Designed scalable backend architecture, integrated Razorpay payment gateway, and implemented JWT-based authentication with role-based access control.",
@@ -38,17 +38,11 @@ const EXPERIENCE = [
   {
     role: "Full Stack Freelancer",
     company: "Remote, India",
-    date: "May 2024 – Jun 2025",
+    date: "Sept 2025 – July 2026",
     desc: "Designed and developed a full-stack pet care platform with veterinary appointment booking and room reservations. Built RESTful APIs for scheduling and availability management.",
     tags: ["Node.js", "REST APIs", "Full Stack", "Client Work"],
   },
-  {
-    role: "Software Developer Intern",
-    company: "Croptr Tech Pvt Ltd — Remote, India",
-    date: "Sept 2023 – Feb 2024",
-    desc: "Built RESTful APIs with Express.js and Node.js for agritech applications. Managed MongoDB/MySQL databases ensuring data integrity for thousands of records within an Agile team.",
-    tags: ["Express.js", "MongoDB", "MySQL", "Agile"],
-  },
+  
 ];
 
 const PROJECTS = [
